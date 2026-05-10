@@ -1,0 +1,81 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.noviastore.app-mergeDebugResources-1:/values/values.xml",
+            "map": [
+                {
+                    "source": "/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    },
+                    "to": {
+                        "startLines": "8",
+                        "startColumns": "4",
+                        "startOffsets": "303",
+                        "endColumns": "48",
+                        "endOffsets": "347"
+                    }
+                },
+                {
+                    "source": "/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/res/values/colors.xml",
+                    "from": {
+                        "startLines": "4,7,2,3,5,6",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "138,262,55,94,178,222",
+                        "endColumns": "39,40,38,43,43,39",
+                        "endOffsets": "173,298,89,133,217,257"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "55,95,136,175,219,263",
+                        "endColumns": "39,40,38,43,43,39",
+                        "endOffsets": "90,131,170,214,258,298"
+                    }
+                },
+                {
+                    "source": "/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "46,66,11,2,38,29,56,19",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "1973,2901,446,55,1632,1240,2432,786",
+                        "endLines": "54,73,17,9,44,36,64,27",
+                        "endColumns": "12,12,12,12,12,12,12,12",
+                        "endOffsets": "2426,3288,780,440,1967,1626,2895,1234"
+                    },
+                    "to": {
+                        "startLines": "9,18,26,33,41,48,56,65",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "352,810,1202,1541,1931,2271,2662,3130",
+                        "endLines": "17,25,32,40,47,55,64,73",
+                        "endColumns": "12,12,12,12,12,12,12,12",
+                        "endOffsets": "805,1197,1536,1926,2266,2657,3125,3578"
+                    }
+                },
+                {
+                    "source": "/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/res/values/themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "401"
+                    },
+                    "to": {
+                        "startLines": "74",
+                        "startColumns": "4",
+                        "startOffsets": "3583",
+                        "endLines": "79",
+                        "endColumns": "12",
+                        "endOffsets": "3929"
+                    }
+                }
+            ]
+        }
+    ]
+}

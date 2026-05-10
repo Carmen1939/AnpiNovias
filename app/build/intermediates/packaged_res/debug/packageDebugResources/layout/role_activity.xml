@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Seleccionar rol" />
+        <TextView style="@style/AppSubtitle" android:text="Elige el tipo de usuario para visualizar tus funciones." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            
+            <TextView style="@style/CardTitle" android:text="Novia Anpi" />
+            <TextView style="@style/CardText" android:text="Accesorios, vestidos y todo lo que necesitas para tu dia especial." />
+    
+
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Menú de navegación" />
+
+        
+        <Button
+            android:id="@+id/btnBuyer"
+            style="@style/AppButton"
+            android:text="Entrar como comprador" />
+
+
+        <Button
+            android:id="@+id/btnSeller"
+            style="@style/AppButton"
+            android:text="Entrar como vendedor" />
+
+
+        <Button
+            android:id="@+id/btnAdmin"
+            style="@style/AppButton"
+            android:text="Entrar como administrador" />
+
+    </LinearLayout>
+</ScrollView>

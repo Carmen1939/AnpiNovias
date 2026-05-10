@@ -1,0 +1,143 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:2:1-45:12
+	package
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:4:5-43:19
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:4:5-43:19
+	android:extractNativeLibs
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:8:9-35
+	android:label
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:6:9-41
+	android:allowBackup
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:7:9-48
+activity#com.example.noviastore.CreateDressActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:10:9-57
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:10:19-54
+activity#com.example.noviastore.EditDressActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:11:9-55
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:11:19-52
+activity#com.example.noviastore.DeleteDressActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:12:9-57
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:12:19-54
+activity#com.example.noviastore.CreateUserActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:13:9-56
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:13:19-53
+activity#com.example.noviastore.EditUserActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:14:9-54
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:14:19-51
+activity#com.example.noviastore.DeleteUserActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:15:9-56
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:15:19-53
+activity#com.example.noviastore.AdminSalesReportActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:16:9-62
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:16:19-59
+activity#com.example.noviastore.AdminProductsActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:17:9-59
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:17:19-56
+activity#com.example.noviastore.AdminUsersActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:18:9-56
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:18:19-53
+activity#com.example.noviastore.AdminDashboardActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:19:9-60
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:19:19-57
+activity#com.example.noviastore.SellerProfileActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:20:9-59
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:20:19-56
+activity#com.example.noviastore.SellerOrdersActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:21:9-58
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:21:19-55
+activity#com.example.noviastore.SellerProductsActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:22:9-60
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:22:19-57
+activity#com.example.noviastore.SellerPanelActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:23:9-57
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:23:19-54
+activity#com.example.noviastore.BuyerProfileActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:24:9-58
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:24:19-55
+activity#com.example.noviastore.PaymentActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:25:9-53
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:25:19-50
+activity#com.example.noviastore.CartActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:26:9-50
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:26:19-47
+activity#com.example.noviastore.ProductDetailActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:27:9-59
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:27:19-56
+activity#com.example.noviastore.CatalogActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:28:9-53
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:28:19-50
+activity#com.example.noviastore.BuyerHomeActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:29:9-55
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:29:19-52
+activity#com.example.noviastore.ForgotPasswordActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:30:9-60
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:30:19-57
+activity#com.example.noviastore.RoleActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:31:9-50
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:31:19-47
+activity#com.example.noviastore.LoginActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:32:9-51
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:32:19-48
+activity#com.example.noviastore.SplashActivity
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:34:9-41:20
+	android:exported
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:36:13-36
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:35:13-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:37:13-40:29
+action#android.intent.action.MAIN
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:38:17-69
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:38:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:39:17-77
+	android:name
+		ADDED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:39:27-74
+uses-sdk
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView style="@style/AppTitle" android:text="Iniciar sesión" />
+        <TextView style="@style/AppSubtitle" android:text="Acceso para administrador, vendedor y comprador." />
+        <EditText style="@style/AppInput" android:layout_marginTop="24dp" android:hint="Correo electrónico" android:inputType="textEmailAddress" />
+        <EditText style="@style/AppInput" android:hint="Contraseña" android:inputType="textPassword" />
+        <Button android:id="@+id/btnLogin" style="@style/AppButton" android:text="Ingresar" />
+        <Button android:id="@+id/btnBiometric" style="@style/AppButton" android:text="Ingresar con biometría" />
+        <Button android:id="@+id/btnForgot" style="@style/AppButton" android:text="Recuperar contraseña" />
+    </LinearLayout>
+</ScrollView>

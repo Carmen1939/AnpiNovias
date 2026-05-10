@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Historial de pedidos recibidos" />
+        <TextView style="@style/AppSubtitle" android:text="Listado de pedidos recibidos." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            
+            <TextView style="@style/CardTitle" android:text="Pedidos recibidos" />
+            <TextView style="@style/CardText" android:text="#001 - Vestido Pirela - Pendiente" />
+            <TextView style="@style/CardText" android:text="#002 - Vestido Noche especial - Confirmado" />
+            <TextView style="@style/CardText" android:text="#003 - Vestido Classic - Entregado" />
+        
+
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Menú de navegación" />
+
+        
+        <Button
+            android:id="@+id/btnSellerPanel"
+            style="@style/AppButton"
+            android:text="Volver al panel vendedor" />
+
+    </LinearLayout>
+</ScrollView>

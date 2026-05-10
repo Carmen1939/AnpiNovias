@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Crear vestido" />
+        <TextView style="@style/AppSubtitle" android:text="Nuevo Vestido." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            <EditText style="@style/AppInput" android:hint="Nombre del vestido" />
+<EditText style="@style/AppInput" android:hint="Precio" />
+<EditText style="@style/AppInput" android:hint="Talla" />
+<EditText style="@style/AppInput" android:hint="Color" />
+<EditText style="@style/AppInput" android:hint="Descripción" />
+
+            <Button
+                android:id="@+id/btnAction"
+                style="@style/AppButton"
+                android:text="Guardar vestido" />
+
+            <Button
+                android:id="@+id/btnBack"
+                style="@style/AppButton"
+                android:text="Volver" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

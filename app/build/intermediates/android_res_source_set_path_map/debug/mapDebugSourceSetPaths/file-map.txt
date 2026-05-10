@@ -1,0 +1,7 @@
+com.example.noviastore.app-pngs-0 /Users/applestorepro/Downloads/NoviaStoreApp/app/build/generated/res/pngs/debug
+com.example.noviastore.app-updated_navigation_xml-1 /Users/applestorepro/Downloads/NoviaStoreApp/app/build/generated/updated_navigation_xml/debug
+com.example.noviastore.app-packageDebugResources-2 /Users/applestorepro/Downloads/NoviaStoreApp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.noviastore.app-packageDebugResources-3 /Users/applestorepro/Downloads/NoviaStoreApp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.noviastore.app-debug-4 /Users/applestorepro/Downloads/NoviaStoreApp/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.noviastore.app-debug-5 /Users/applestorepro/Downloads/NoviaStoreApp/app/src/debug/res
+com.example.noviastore.app-main-6 /Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/res

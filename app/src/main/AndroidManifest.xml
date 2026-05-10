@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.NoviaStore"
+        android:supportsRtl="true">
+
+        <activity android:name=".CreateDressActivity" />
+        <activity android:name=".EditDressActivity" />
+        <activity android:name=".DeleteDressActivity" />
+        <activity android:name=".CreateUserActivity" />
+        <activity android:name=".EditUserActivity" />
+        <activity android:name=".DeleteUserActivity" />
+        <activity android:name=".AdminSalesReportActivity" />
+        <activity android:name=".AdminProductsActivity" />
+        <activity android:name=".AdminUsersActivity" />
+        <activity android:name=".AdminDashboardActivity" />
+        <activity android:name=".SellerProfileActivity" />
+        <activity android:name=".SellerOrdersActivity" />
+        <activity android:name=".SellerProductsActivity" />
+        <activity android:name=".SellerPanelActivity" />
+        <activity android:name=".BuyerProfileActivity" />
+        <activity android:name=".PaymentActivity" />
+        <activity android:name=".CartActivity" />
+        <activity android:name=".ProductDetailActivity" />
+        <activity android:name=".CatalogActivity" />
+        <activity android:name=".BuyerHomeActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".RoleActivity" />
+        <activity android:name=".LoginActivity" />
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

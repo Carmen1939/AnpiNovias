@@ -1,0 +1,112 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.noviastore"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:4:5-43:19
+12        android:allowBackup="true"
+12-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:5:9-35
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="@string/app_name"
+15-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:6:9-41
+16        android:supportsRtl="true"
+16-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:8:9-35
+17        android:testOnly="true"
+18        android:theme="@style/Theme.NoviaStore" >
+18-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:7:9-48
+19        <activity android:name="com.example.noviastore.CreateDressActivity" />
+19-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:10:9-57
+19-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:10:19-54
+20        <activity android:name="com.example.noviastore.EditDressActivity" />
+20-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:11:9-55
+20-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:11:19-52
+21        <activity android:name="com.example.noviastore.DeleteDressActivity" />
+21-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:12:9-57
+21-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:12:19-54
+22        <activity android:name="com.example.noviastore.CreateUserActivity" />
+22-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:13:9-56
+22-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:13:19-53
+23        <activity android:name="com.example.noviastore.EditUserActivity" />
+23-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:14:9-54
+23-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:14:19-51
+24        <activity android:name="com.example.noviastore.DeleteUserActivity" />
+24-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:15:9-56
+24-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:15:19-53
+25        <activity android:name="com.example.noviastore.AdminSalesReportActivity" />
+25-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:16:9-62
+25-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:16:19-59
+26        <activity android:name="com.example.noviastore.AdminProductsActivity" />
+26-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:17:9-59
+26-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:17:19-56
+27        <activity android:name="com.example.noviastore.AdminUsersActivity" />
+27-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:18:9-56
+27-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:18:19-53
+28        <activity android:name="com.example.noviastore.AdminDashboardActivity" />
+28-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:19:9-60
+28-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:19:19-57
+29        <activity android:name="com.example.noviastore.SellerProfileActivity" />
+29-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:20:9-59
+29-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:20:19-56
+30        <activity android:name="com.example.noviastore.SellerOrdersActivity" />
+30-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:21:9-58
+30-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:21:19-55
+31        <activity android:name="com.example.noviastore.SellerProductsActivity" />
+31-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:22:9-60
+31-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:22:19-57
+32        <activity android:name="com.example.noviastore.SellerPanelActivity" />
+32-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:23:9-57
+32-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:23:19-54
+33        <activity android:name="com.example.noviastore.BuyerProfileActivity" />
+33-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:24:9-58
+33-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:24:19-55
+34        <activity android:name="com.example.noviastore.PaymentActivity" />
+34-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:25:9-53
+34-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:25:19-50
+35        <activity android:name="com.example.noviastore.CartActivity" />
+35-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:26:9-50
+35-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:26:19-47
+36        <activity android:name="com.example.noviastore.ProductDetailActivity" />
+36-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:27:9-59
+36-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:27:19-56
+37        <activity android:name="com.example.noviastore.CatalogActivity" />
+37-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:28:9-53
+37-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:28:19-50
+38        <activity android:name="com.example.noviastore.BuyerHomeActivity" />
+38-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:29:9-55
+38-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:29:19-52
+39        <activity android:name="com.example.noviastore.ForgotPasswordActivity" />
+39-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:30:9-60
+39-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:30:19-57
+40        <activity android:name="com.example.noviastore.RoleActivity" />
+40-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:31:9-50
+40-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:31:19-47
+41        <activity android:name="com.example.noviastore.LoginActivity" />
+41-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:32:9-51
+41-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:32:19-48
+42        <activity
+42-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:34:9-41:20
+43            android:name="com.example.noviastore.SplashActivity"
+43-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:35:13-43
+44            android:exported="true" >
+44-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:36:13-36
+45            <intent-filter>
+45-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:37:13-40:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:38:17-69
+46-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:38:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:39:17-77
+48-->/Users/applestorepro/Downloads/NoviaStoreApp/app/src/main/AndroidManifest.xml:39:27-74
+49            </intent-filter>
+50        </activity>
+51    </application>
+52
+53</manifest>

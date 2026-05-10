@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Editar usuario" />
+        <TextView style="@style/AppSubtitle" android:text="Modificra un usuario." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            <EditText style="@style/AppInput" android:hint="Correo del usuario" />
+<EditText style="@style/AppInput" android:hint="Nuevo nombre" />
+<EditText style="@style/AppInput" android:hint="Nuevo rol" />
+<EditText style="@style/AppInput" android:hint="Nuevo estado" />
+
+            <Button
+                android:id="@+id/btnAction"
+                style="@style/AppButton"
+                android:text="Actualizar usuario" />
+
+            <Button
+                android:id="@+id/btnBack"
+                style="@style/AppButton"
+                android:text="Volver" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

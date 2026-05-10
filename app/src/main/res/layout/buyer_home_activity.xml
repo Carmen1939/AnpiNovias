@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Inicio comprador" />
+        <TextView style="@style/AppSubtitle" android:text="Pantalla de bienvenida con promociones de vestidos de novia." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            
+            <TextView style="@style/CardTitle" android:text="Anpi Novias Store" />
+            <TextView style="@style/CardText" android:text="Encuentra tu vestido idea, Aqui en Anpi Novias." />
+    
+
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Menú de navegación" />
+
+        
+        <Button
+            android:id="@+id/btnCatalog"
+            style="@style/AppButton"
+            android:text="Ver catálogo" />
+
+
+        <Button
+            android:id="@+id/btnCart"
+            style="@style/AppButton"
+            android:text="Ver carrito" />
+
+
+        <Button
+            android:id="@+id/btnBuyerProfile"
+            style="@style/AppButton"
+            android:text="Perfil comprador" />
+
+
+        <Button
+            android:id="@+id/btnRoles"
+            style="@style/AppButton"
+            android:text="Cambiar rol" />
+
+    </LinearLayout>
+</ScrollView>

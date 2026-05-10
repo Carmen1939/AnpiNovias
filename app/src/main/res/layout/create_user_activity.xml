@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Crear usuario" />
+        <TextView style="@style/AppSubtitle" android:text="Nuevo usuario." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            <EditText style="@style/AppInput" android:hint="Nombre completo" />
+<EditText style="@style/AppInput" android:hint="Correo electrónico" />
+<EditText style="@style/AppInput" android:hint="Rol: administrador, vendedor o comprador" />
+<EditText style="@style/AppInput" android:hint="Contraseña temporal" />
+
+            <Button
+                android:id="@+id/btnAction"
+                style="@style/AppButton"
+                android:text="Guardar usuario" />
+
+            <Button
+                android:id="@+id/btnBack"
+                style="@style/AppButton"
+                android:text="Volver" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Panel vendedor" />
+        <TextView style="@style/AppSubtitle" android:text="Menú principal del vendedor para administrar vestidos y pedidos." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            
+            <TextView style="@style/CardTitle" android:text="Novia Anpi" />
+            <TextView style="@style/CardText" android:text="Aqui esta tu vestido so;ado." />
+    
+
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Menú de navegación" />
+
+        
+        <Button
+            android:id="@+id/btnSellerProducts"
+            style="@style/AppButton"
+            android:text="CRUD de vestidos" />
+
+
+        <Button
+            android:id="@+id/btnSellerOrders"
+            style="@style/AppButton"
+            android:text="Historial de pedidos" />
+
+
+        <Button
+            android:id="@+id/btnSellerProfile"
+            style="@style/AppButton"
+            android:text="Perfil vendedor" />
+
+
+        <Button
+            android:id="@+id/btnRoles"
+            style="@style/AppButton"
+            android:text="Cambiar rol" />
+
+    </LinearLayout>
+</ScrollView>

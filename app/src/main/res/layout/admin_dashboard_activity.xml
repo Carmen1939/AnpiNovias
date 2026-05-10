@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/AppTitle" android:text="Dashboard administrador" />
+        <TextView style="@style/AppSubtitle" android:text="Metricas de oroductos y usuarios." />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical">
+
+            
+            <TextView style="@style/CardTitle" android:text="Resumen administrativo" />
+            <TextView style="@style/CardText" android:text="Usuarios registrados: 24" />
+            <TextView style="@style/CardText" android:text="Vestidos publicados: 18" />
+            <TextView style="@style/CardText" android:text="Ventas simuladas: $12.500.000" />
+        
+
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:text="Menú de navegación" />
+
+        
+        <Button
+            android:id="@+id/btnUsers"
+            style="@style/AppButton"
+            android:text="Gestionar usuarios" />
+
+
+        <Button
+            android:id="@+id/btnProducts"
+            style="@style/AppButton"
+            android:text="Gestionar productos" />
+
+
+        <Button
+            android:id="@+id/btnSales"
+            style="@style/AppButton"
+            android:text="Reporte de ventas" />
+
+
+        <Button
+            android:id="@+id/btnRoles"
+            style="@style/AppButton"
+            android:text="Cambiar rol" />
+
+    </LinearLayout>
+</ScrollView>

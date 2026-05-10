@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rose">#C86B85</color>
+    <color name="rose_dark">#8E3F58</color>
+    <color name="cream">#FFF7F3</color>
+    <color name="text_dark">#2F2F2F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="danger">#B3261E</color>
+</resources>
